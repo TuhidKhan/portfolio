@@ -1,0 +1,4 @@
+ErrorDocument 404 /index.html
+RewriteEngine On
+RewriteRule ^projects\.html$ /index.html?view=projects [R=302,L,QSA]
+RewriteRule ^(ai-ad-maker|parking_lot-space-detection|pakistan-law-helper|careerbridge-ai-resume-maker|handwritten-notes-to-digital-text|ppe-detection-system|vehicle-number-plate-recognition|currency-note-recognition)\.html$ /index.html?project=$1 [R=302,L,QSA]

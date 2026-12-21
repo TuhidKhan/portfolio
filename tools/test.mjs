@@ -28,7 +28,7 @@ try {
       String(width),
     );
     if ([375, 1280].includes(width))
-      await page.screenshot({ path: "../home" + width + ".png" });
+      await page.screenshot({ path: "../../work/home" + width + ".png" });
   }
   await page.setViewportSize({ width: 375, height: 810 });
   await click("#menu");
@@ -64,8 +64,12 @@ try {
   assert.equal(await count(), 1);
   await click(".search button");
   assert.equal(await count(), 6);
-  for (const file of (await import("./data.mjs")).verified) {
-    await go(file.slug);
+  globalThis.window = {};
+  await import("../assets/js/projects.js");
+  for (const file of window.projects) {
+    await page.goto(
+      pathToFileURL("dist/index.html").href + "?project=" + file.slug,
+    );
     assert.equal(await page.innerText("h1"), file.title);
     assert(
       await page.evaluate(

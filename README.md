@@ -1,47 +1,49 @@
-# Tuhid Khan · AI engineering portfolio
+# Tuhid Khan · Portfolio
 
-## Start here
+Open this folder in VS Code. Open **index.html** in Chrome to preview. Edit one of the files below, save with Ctrl+S and refresh Chrome. There is no build step for everyday content or CSS changes.
 
-To view the finished website, extract the production ZIP and open index.html. Keep the assets folder, fonts, styles, scripts and other pages beside it. No installation is needed for hosting.
+## Where to edit
 
-## Publish on InfinityFree
+| What you want to change | File |
+| --- | --- |
+| Name, job title, headline, bio, LinkedIn, GitHub, email or CV | [profile.js](assets/js/profile.js) |
+| Project cards, screenshots, case studies and demo links | [projects.js](assets/js/projects.js) |
+| Journey, services and technology groups | [sections.js](assets/js/sections.js) |
+| Portrait and screenshots | [images](assets/images/) |
+| Colors, spacing, fonts and responsive layout | [style.css](assets/css/style.css) |
 
-1. Open Hosting Accounts and select tuhidkhan.42web.io. Open File Manager and enter the site's htdocs folder.
-2. Save a backup of any existing website. Upload the **contents** of the extracted production ZIP. You should see htdocs/index.html, htdocs/site.js and htdocs/assets/tuhid.jpg. Do not upload the source ZIP or put the files inside another dist folder.
-3. If the host shows a default index.php or index2.html, back up the default page before renaming it. The optional .htaccess file only sets the error page. If custom directives are disabled, leave it out.
-4. Open https://tuhidkhan.42web.io/ and test Projects, a case study, the LinkedIn link and a refresh. Check that HTTPS works before sharing. If DNS is still updating, try again later.
+## Example — add a demo link
 
-## Personal information checklist
+Open **assets/js/projects.js**, press Ctrl+F and find AI Ad Maker. Change the empty demo field to your real public URL. Keep the quotation marks and comma.
 
-- Confirm name, title, portrait, LinkedIn, GitHub and availability in data.mjs.
-- Add a public email, WhatsApp (country code and digits only) or Kaggle URL only if you want to publish them. Email enables a copy button and a form that opens the visitor’s mail app. No message is sent automatically.
-- Optional CV: place a PDF in assets and set cv to "assets/Tuhid-Khan.pdf". Replace assets/tuhid.jpg to change the photo, or update portrait. Only put public files in assets.
-- Review phase statuses and the mentorship description when starting AI Agents. The first three statuses are unset. Edit history for education, employment or certifications. Entries support organization, role, start, end, description, skills, image and credential.
-- Confirm each project description and add any public demo links. Current artwork illustrates the workflow. No accuracy or client claims have been added.
+    github: "https://github.com/TuhidKhan/ai-ad-maker",
+    demo: "https://your-app.example.com",
 
-## Edit and rebuild
+Leave demo empty if the app is not online. Never publish passwords, tokens or local development addresses.
 
-Use Node 24 and npm. Extract the source ZIP, open a terminal in the directory containing package.json and run:
+## Add a card
 
-    npm ci
-    npm run build
-    npm run dev
+1. In projects.js copy one complete project, from the opening brace to the closing brace and comma. Include its nested sections.
+2. Paste it inside the list immediately before the final closing square bracket.
+3. Give it a unique slug like my-research-tool. Replace the title, summary, tags, GitHub URL, demo URL, steps and case study text. Clear fields that do not apply.
+4. Set phase to 1 for Analytics, 2 for Machine Learning, 3 for Computer Vision, 4 for Generative AI, 5 for Agents or 6 for Automation. Set verified to true for work ready to publish. Only the first three featured projects appear on the home page.
+5. For a screenshot, put the image in assets/images and set image to "assets/images/my-research-tool.jpg". Leave image empty to use an illustration.
+6. Save, refresh and open Explore All Projects. Share the case study using index.html?project=my-research-tool. Every project uses the same page.
 
-The build checks TypeScript and uses esbuild to bundle React. Vite preview serves the generated dist folder locally. Rebuild after edits and refresh. To run the local browser checks with Edge installed, run node test.mjs after building. Tests assume the original portfolio data. Set BROWSER to chrome for Chrome.
+## InfinityFree
 
-- **data.mjs** holds the profile, services, phases, technology groups and project data. Each record lists the repository slug, title, phase number, overview, comma-separated tools, problem, pipe-separated workflow, implementation and limitations. The first three are featured by default. To customize a record, add an override after the verified map and before projects is exported, for example:
+For a first upload, extract the website ZIP inside htdocs. The root should contain index.html, assets/, robots.txt, sitemap.xml and the optional .htaccess. Check the home page and open one case study. The included Apache rules redirect the original eight project URLs when supported. Previously uploaded HTML files may remain on the server. Keep a backup before removing any old files.
 
-      Object.assign(verified[0], { featured: true, image: "assets/ad-maker.webp" })
-      verified[0].sections["What I learned"] = "Replace with your own reflection."
+For a text or link edit, upload just the changed JS file into htdocs/assets/js. For a new screenshot also upload the image into htdocs/assets/images. Refresh with Ctrl+F5. Adding projects works immediately. Run npm run build for an updated sitemap and upload it to htdocs when adding or removing projects.
 
-  Add only real files. Use a unique lowercase slug without spaces and check the repository link. For a standalone project set github to an empty string. Optional fields include demo, image, before and after. Provide both comparison images with matching dimensions for a vision case study. Any named section with text appears in order. Examples include model comparison, train/test split, source grounding, human approval, error handling and evaluation. Use empty strings for missing items. The project list, counts, filters, FAQ and sitemap update at build time.
-- **Preview samples** by setting demoMode to true in data.mjs and running npm run build. Open preview/index.html. This adds 24 labeled concepts and example services. Set demoMode back to false and rebuild dist before publishing. Use a fresh build directory when removing pages so old files cannot be uploaded.
-- **app.tsx** contains the page components, illustrations, search, dialogs and local FAQ. **style.css** contains the theme variables, breakpoints and motion settings. **build.mjs** generates static pages, metadata and the sitemap. There are no API keys or external runtime services.
+## GitHub
 
-## Other hosts and domains
+After checking the website, open Source Control in VS Code. Stage the changed files, enter a short description, commit, then sync. This saves the source on GitHub. InfinityFree needs its own upload.
 
-For cPanel use public_html under the selected domain. For Netlify or Vercel use npm run build with dist as the publish directory and the static site preset. The project uses actual .html pages, including projects.html and one file per case study. No single-page rewrite is needed. Use 404.html as the custom missing-page document. Keep the site at the domain root.
+## Developer notes
 
-For a different domain, add it to the hosting account, follow that host’s DNS instructions at the registrar, enable HTTPS and update profile.domain without a trailing slash. Rebuild and publish the new files. Setting the domain in the code alone does not register a name or change DNS.
+The app runs from index.html and assets. The production script assets/js/site.js is generated. Edit React components in src only for changes to layout or behavior. Home.tsx controls the home sections. ProjectCards.tsx controls cards and previews. Explorer.tsx controls search. CaseStudy.tsx displays all case studies. Assistant.tsx handles the local FAQ. Artwork.tsx draws the illustrations. shared.tsx contains navigation and common helpers. main.tsx selects the view.
 
-Manrope and Inter are served locally with their licenses. Icons use Lucide and Simple Icons. Brand marks belong to their respective owners.
+On a fresh clone use Node 24, npm ci and npm run build to compile component changes. Run npm test with Edge installed for the eight-project regression checks. The tests use the original project names and counts. npm run dev starts the local preview. A normal content edit reads directly from the JS files. Do not edit the generated dist folder. VS Code hides compiled files, dependencies and dist to keep the sidebar simple.
+
+Sample ideas are in assets/js/samples.js. Keep demoMode false for publishing. Homepage search metadata lives in index.html. Update it and robots.txt if your domain or identity changes. Project URLs share the homepage social preview on crawlers that do not execute JavaScript.
