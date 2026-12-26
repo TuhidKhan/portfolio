@@ -1,0 +1,28 @@
+{
+  "title": "Heart Disease Classification",
+  "description": "I train a logistic regression classifier and examine its errors with a confusion matrix.",
+  "technologies": [
+    "Python",
+    "Pandas",
+    "Scikit-learn"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/heart_disease_ml_6.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 140,
+  "caseStudy": {
+    "workflow": [
+      "Split data",
+      "Scale features",
+      "Inspect errors"
+    ],
+    "sections": {
+      "The problem": "How can I distinguish different types of classification errors?",
+      "How it works": "I split the records into training and test sets, scale the features and compare predictions with the recorded labels.",
+      "Limitations": "This is a learning exercise without clinical validation."
+    },
+    "before": "",
+    "after": ""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Social Media Content Rewriter",
+  "description": "I built BuzzReach to turn one article into an X thread, a LinkedIn post and an email newsletter.",
+  "technologies": [
+    "Python",
+    "Streamlit",
+    "LangChain",
+    "Groq",
+    "Gemini"
+  ],
+  "github": "https://github.com/TuhidKhan/social-media-content-rewriter",
+  "demo": "https://social-media-content-rewriter.streamlit.app",
+  "featured": false,
+  "published": true,
+  "order": 210,
+  "caseStudy": {
+    "workflow": [
+      "Paste article",
+      "Apply prompts",
+      "Review drafts"
+    ],
+    "sections": {
+      "The problem": "Each publishing channel has its own format and tone.",
+      "How it works": "The app uses separate prompts for a thread, a professional post and a newsletter.",
+      "Limitations": "Generated drafts need a check against the source article before publishing."
+    },
+    "before": "",
+    "after": ""
+  }
+}

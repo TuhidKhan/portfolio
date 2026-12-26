@@ -1,0 +1,33 @@
+{
+  "AI & Data": [
+    "Python",
+    "OpenCV",
+    "YOLO",
+    "EasyOCR",
+    "ResNet-50",
+    "OCR"
+  ],
+  "Generative AI & Agents": [
+    "Gemini",
+    "Groq",
+    "RAG",
+    "ChromaDB",
+    "BM25"
+  ],
+  "Development": [
+    "Next.js",
+    "FastAPI",
+    "Streamlit",
+    "Node.js",
+    "Tailwind CSS"
+  ],
+  "Automation & Integrations": [
+    "FFmpeg",
+    "FastAPI"
+  ],
+  "Deployment & Tools": [
+    "Netlify",
+    "Hugging Face",
+    "GitHub"
+  ]
+}

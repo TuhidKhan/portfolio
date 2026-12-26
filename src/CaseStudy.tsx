@@ -55,6 +55,18 @@ export function Study({ a }: { a: Project }) {
             </figcaption>
           </figure>
         )}
+        {a.screenshots?.map((src, i) => (
+          <figure key={src}>
+            <img
+              className="art"
+              style={{ height: "auto", aspectRatio: "auto" }}
+              src={src}
+              loading="lazy"
+              alt={a.title + " screenshot " + (i + 1)}
+              onError={(e) => (e.currentTarget.hidden = true)}
+            />
+          </figure>
+        ))}
         {a.flow.length > 0 && (
           <>
             <h2>System architecture</h2>

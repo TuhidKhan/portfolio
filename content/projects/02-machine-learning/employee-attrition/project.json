@@ -1,0 +1,28 @@
+{
+  "title": "Employee Attrition Models",
+  "description": "I compare four classifiers on an employee attrition dataset using five-fold cross-validation.",
+  "technologies": [
+    "Python",
+    "Scikit-learn",
+    "XGBoost"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/HR_Attrition_Project_07.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 150,
+  "caseStudy": {
+    "workflow": [
+      "Prepare features",
+      "Compare models",
+      "Tune parameters"
+    ],
+    "sections": {
+      "The problem": "How do different classifiers perform on the same attrition task?",
+      "How it works": "I compare logistic regression, nearest neighbors, random forest and XGBoost, then explore randomized parameter search.",
+      "Limitations": "The models cannot explain why an employee left."
+    },
+    "before": "",
+    "after": ""
+  }
+}

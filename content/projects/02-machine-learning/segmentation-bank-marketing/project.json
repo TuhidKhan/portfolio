@@ -1,0 +1,29 @@
+{
+  "title": "Customer Segmentation & Bank Marketing",
+  "description": "I group mall customers by income and spending, then explore bank marketing responses in a separate exercise.",
+  "technologies": [
+    "Python",
+    "Scikit-learn",
+    "TensorFlow",
+    "Keras"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/unsup_and_deep_project_9.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 170,
+  "caseStudy": {
+    "workflow": [
+      "Explore customer data",
+      "Cluster shoppers",
+      "Classify responses"
+    ],
+    "sections": {
+      "The problem": "How does grouping unlabeled data differ from predicting a known outcome?",
+      "How it works": "I explore PCA and Gaussian mixtures with mall data and train a neural network to classify term deposit responses.",
+      "Limitations": "The two exercises use separate datasets and populations."
+    },
+    "before": "",
+    "after": ""
+  }
+}

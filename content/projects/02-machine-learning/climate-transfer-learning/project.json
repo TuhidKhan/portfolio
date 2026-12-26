@@ -1,0 +1,29 @@
+{
+  "title": "Climate Forecasting & Transfer Learning",
+  "description": "I forecast Delhi mean temperatures and explore transfer learning for images in a second exercise.",
+  "technologies": [
+    "Python",
+    "statsmodels",
+    "Prophet",
+    "TensorFlow"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/time_series_AND_transfer_learning_project_11.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 190,
+  "caseStudy": {
+    "workflow": [
+      "Prepare time series",
+      "Forecast temperatures",
+      "Adapt image model"
+    ],
+    "sections": {
+      "The problem": "How can I model seasonal data and reuse a pretrained image network?",
+      "How it works": "I explore ARIMA, SARIMA and Prophet on climate data. A separate exercise uses MobileNetV2 for image classification.",
+      "Limitations": "The image model is independent of the temperature forecasts."
+    },
+    "before": "",
+    "after": ""
+  }
+}

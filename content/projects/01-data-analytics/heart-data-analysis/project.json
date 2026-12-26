@@ -1,0 +1,28 @@
+{
+  "title": "Heart Disease Data Analysis",
+  "description": "I explore distributions and relationships in a heart disease dataset using descriptive statistics.",
+  "technologies": [
+    "Python",
+    "Pandas",
+    "Seaborn"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/Heart_Disease_Dataset_Analysis_5.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 130,
+  "caseStudy": {
+    "workflow": [
+      "Summarize variables",
+      "Inspect distributions",
+      "Compare correlations"
+    ],
+    "sections": {
+      "The problem": "Averages alone give little information about distribution shape.",
+      "How it works": "I examine skewness and kurtosis, then compare Pearson and Spearman correlations.",
+      "Limitations": "The analysis describes a dataset and cannot diagnose an individual."
+    },
+    "before": "",
+    "after": ""
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "SafeSite AI",
+  "description": "I built a visual review tool for spotting protective equipment in workplace photos.",
+  "technologies": [
+    "Python",
+    "YOLO",
+    "FastAPI",
+    "Netlify"
+  ],
+  "github": "https://github.com/TuhidKhan/ppe-detection-system",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 60,
+  "caseStudy": {
+    "workflow": [
+      "Site image",
+      "YOLOv8",
+      "Detection review"
+    ],
+    "sections": {
+      "The problem": "Reviewing site photos manually makes it easy to miss protective equipment.",
+      "How it works": "The web interface sends an image to a FastAPI service. The detector identifies visible equipment for a reviewer.",
+      "Limitations": "Hidden equipment may go undetected. A person must review safety decisions."
+    },
+    "before": "",
+    "after": ""
+  }
+}

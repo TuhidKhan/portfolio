@@ -1,0 +1,29 @@
+{
+  "title": "Handwriting to Text",
+  "description": "I convert photos of handwritten notes into searchable, editable text.",
+  "technologies": [
+    "Python",
+    "OpenCV",
+    "EasyOCR",
+    "OCR"
+  ],
+  "github": "https://github.com/TuhidKhan/handwritten-notes-to-digital-text",
+  "demo": "https://handwritten-notes-to-digital-text.streamlit.app",
+  "featured": false,
+  "published": true,
+  "order": 50,
+  "caseStudy": {
+    "workflow": [
+      "Note photo",
+      "OpenCV",
+      "Editable text"
+    ],
+    "sections": {
+      "The problem": "Handwritten notes are difficult to search or reuse in a document.",
+      "How it works": "OpenCV prepares the image before EasyOCR recognizes the writing. The result can be edited instead of retyping the whole page.",
+      "Limitations": "Unclear handwriting can lead to recognition errors."
+    },
+    "before": "",
+    "after": ""
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Student Performance Analysis",
+  "description": "I compare math, reading and writing scores by test preparation and parental education.",
+  "technologies": [
+    "Python",
+    "Pandas",
+    "Seaborn",
+    "Matplotlib"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/student_performence_Analysis_1.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 90,
+  "caseStudy": {
+    "workflow": [
+      "Clean records",
+      "Group students",
+      "Compare scores"
+    ],
+    "sections": {
+      "The problem": "How do average scores vary across student groups?",
+      "How it works": "I group the cleaned records and examine correlations between subject scores.",
+      "Limitations": "Group averages cannot establish the effect of test preparation."
+    },
+    "before": "",
+    "after": ""
+  }
+}

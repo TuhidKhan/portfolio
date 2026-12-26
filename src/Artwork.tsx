@@ -7,8 +7,17 @@ export function Art({
   item: Project;
   raw?: boolean;
 }) {
-  if (a.image)
-    return <img className="art" loading="lazy" src={a.image} alt={a.title} />;
+  const [broken, setBroken] = state("");
+  if (a.image && broken !== a.image)
+    return (
+      <img
+        className="art"
+        loading="lazy"
+        src={a.image}
+        onError={() => setBroken(a.image)}
+        alt={a.title}
+      />
+    );
   const known = [
     "ai-ad-maker",
     "parking_lot-space-detection",

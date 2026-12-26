@@ -1,0 +1,30 @@
+{
+  "title": "Auto Video Creator",
+  "description": "I turn a tech topic into an editable script and a narrated vertical video.",
+  "technologies": [
+    "React",
+    "Node.js",
+    "Express",
+    "Gemini",
+    "Groq"
+  ],
+  "github": "https://github.com/TuhidKhan/auto-video-creator",
+  "demo": "https://auto-video-creator.onrender.com",
+  "featured": false,
+  "published": true,
+  "order": 200,
+  "caseStudy": {
+    "workflow": [
+      "Enter a topic",
+      "Review the script",
+      "Render video"
+    ],
+    "sections": {
+      "The problem": "Creating a short explainer involves scripting, narration and animation.",
+      "How it works": "The app drafts a script for review. After approval, it prepares narration and renders a portrait video in the background.",
+      "Limitations": "The script needs review before rendering. The free demo may take time to wake up."
+    },
+    "before": "",
+    "after": ""
+  }
+}

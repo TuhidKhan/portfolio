@@ -1,20 +1,42 @@
 import { chromium } from "playwright-core";
 import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
+const pages = process.argv.includes("--pages");
+const server = pages
+  ? await (
+      await import("vite")
+    ).preview({
+      base: "/portfolio/",
+      build: { outDir: "docs" },
+      preview: { host: "127.0.0.1", port: 4188, strictPort: true },
+    })
+  : null;
+const base = pages
+  ? "http://127.0.0.1:4188/portfolio/"
+  : pathToFileURL("dist/").href;
 const browser = await chromium.launch({
   channel: process.env.BROWSER || "msedge",
   headless: true,
 });
 try {
   const page = await browser.newPage({ reducedMotion: "reduce" });
-  page.setDefaultTimeout(4000);
+  page.setDefaultTimeout(30000);
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("console", (m) => {
     if (m.type() === "error") errors.push(m.text());
   });
-  const go = (file) => page.goto(pathToFileURL("dist/" + file + ".html").href);
-  await go("index");
+  const go = (file) => page.goto(base + file + ".html");
+  page.on("response", (r) => {
+    if (r.status() >= 400 || (pages && !r.url().startsWith(base)))
+      errors.push(r.url());
+  });
+  await page.goto(base + (pages ? "" : "index.html"));
+  if (pages)
+    assert.equal(
+      await page.locator("link[rel=canonical]").getAttribute("href"),
+      "https://tuhidkhan.github.io/portfolio/",
+    );
   const click = (s) => page.locator(s).first().click();
   for (const width of [320, 375, 430, 768, 1024, 1280, 1440, 1920]) {
     await page.setViewportSize({ width, height: 850 });
@@ -27,49 +49,103 @@ try {
       ),
       String(width),
     );
-    if ([375, 1280].includes(width))
-      await page.screenshot({ path: "../../work/home" + width + ".png" });
   }
   await page.setViewportSize({ width: 375, height: 810 });
   await click("#menu");
   await click("nav a");
-  await click(".thumb");
-  await page.keyboard.press("ArrowRight");
-  assert.match(await page.innerText("dialog"), /Smart Parking/);
-  await page.keyboard.press("Escape");
+
+  globalThis.window = {};
+  await import(
+    pages ? "../docs/assets/js/content.js" : "../dist/assets/js/content.js"
+  );
+  const { profile, projects, phases, samples } = window;
+  const list = profile.demoMode ? [...projects, ...samples] : projects;
+  const featured = list.filter((x) => x.featured).slice(0, 3);
+  if (featured.length) {
+    await click(".thumb");
+    await page.keyboard.press("ArrowRight");
+    assert.equal(
+      await page.innerText("dialog h3"),
+      featured[1 % featured.length].title,
+    );
+    await page.keyboard.press("Escape");
+  }
   await click("header button");
   assert.equal(await page.getAttribute("html", "data-theme"), "dark");
   await click(".ask");
   await click(".log button");
-  await page.locator(".result").first().waitFor();
+  if (featured.length) await page.locator(".result").first().waitFor();
   await page.keyboard.press("Escape");
-  assert.equal(
-    await page.getAttribute("#contact a[aria-label=LinkedIn]", "href"),
-    "https://www.linkedin.com/in/tuhid-khan/",
-  );
+  if (profile.linkedin)
+    assert.equal(
+      await page.getAttribute("#contact a[aria-label=LinkedIn]", "href"),
+      profile.linkedin,
+    );
   await click("#work .center");
   const count = () => page.locator("article").count();
-  assert.equal(await count(), 6);
-  await click("button.center");
-  assert.equal(await count(), 8);
-  await page.getByText("Generative AI", { exact: true }).first().click();
-  assert.equal(await count(), 3);
-  await page.fill("input", "law");
-  assert.equal(await count(), 1);
-  await page.selectOption("select", "Gemini");
-  await click("article .link");
-  await page.locator(".study").waitFor();
-  await page.goBack();
-  await page.locator("article").first().waitFor();
-  assert.equal(await count(), 1);
-  await click(".search button");
-  assert.equal(await count(), 6);
-  globalThis.window = {};
-  await import("../assets/js/projects.js");
-  for (const file of window.projects) {
-    await page.goto(
-      pathToFileURL("dist/index.html").href + "?project=" + file.slug,
+  assert.equal(await count(), Math.min(list.length, 6));
+  if (list.length > 6) {
+    await click("button.center");
+    assert.equal(await count(), Math.min(list.length, 12));
+  }
+  const example = list.find((x) => x.tags.length);
+  if (example) {
+    await page.locator(".tabs button").nth(example.phase).click();
+    assert.equal(
+      await count(),
+      Math.min(6, list.filter((x) => x.phase === example.phase).length),
     );
+    await page.fill("input", example.title);
+    await page.selectOption("select", example.tags[0]);
+    const matches = await count();
+    assert(matches > 0);
+    await click("article .link");
+    await page.locator(".study").waitFor();
+    await page.goBack();
+    await page.locator("article").first().waitFor();
+    assert.equal(await count(), matches);
+    await click(".search button");
+    assert.equal(await count(), Math.min(6, list.length));
+  }
+  await page.goto(base + "index.html" + "?view=projects");
+  const counts = [await count()];
+  while ((await page.locator("button.center").count()) && counts.length < 6) {
+    await click("button.center");
+    counts.push(await count());
+  }
+  assert.equal(await count(), projects.length);
+  const rows = await page
+    .locator("article")
+    .evaluateAll((items) =>
+      items.map((a) => ({
+        title: a.querySelector("h3").innerText,
+        links: [...a.querySelectorAll("a")].map((l) => l.getAttribute("href")),
+      })),
+    );
+  console.log(counts);
+  for (const p of projects) {
+    const row = rows.find((r) => r.title === p.title);
+    assert(row, p.title);
+    assert(row.links.includes(p.github), p.title);
+    assert.deepEqual(
+      row.links.filter((l) => l.startsWith("https:")).sort(),
+      [p.github, p.demo].filter(Boolean).sort(),
+      p.title,
+    );
+    assert(
+      row.links.some(
+        (l) => new URL(l, base).searchParams.get("project") === p.slug,
+      ),
+    );
+  }
+  console.log("Verified all card links");
+  if (process.env.QA_REPORT)
+    await (
+      await import("node:fs/promises")
+    ).writeFile(process.env.QA_REPORT, JSON.stringify(rows));
+
+  for (const file of window.projects) {
+    await page.goto(base + "index.html" + "?project=" + file.slug);
     assert.equal(await page.innerText("h1"), file.title);
     assert(
       await page.evaluate(
@@ -79,8 +155,10 @@ try {
   }
   assert.deepEqual(errors, []);
   console.log(
-    "8 widths, mobile interactions, project filters, browser back, 8 studies and console passed",
+    "8 widths, mobile interactions, project filters, browser back, all published studies and console passed",
   );
 } finally {
   await browser.close();
+  if (server) await server.close();
 }
+

@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Data Analytics",
+    "description": "Clean data, explore patterns and communicate findings visually.",
+    "status": "",
+    "skills": "SQL · Pandas"
+  },
+  {
+    "title": "Machine Learning",
+    "description": "Compare predictive models and test them on unseen data.",
+    "status": "",
+    "skills": "Scikit-learn · XGBoost"
+  },
+  {
+    "title": "Computer Vision",
+    "description": "Detect objects, read text and classify images.",
+    "status": "",
+    "skills": "OpenCV · YOLO"
+  },
+  {
+    "title": "Generative AI",
+    "description": "Ground answers in documents and generate useful content.",
+    "status": "Completed",
+    "skills": "Gemini · RAG"
+  },
+  {
+    "title": "AI Agents",
+    "description": "Coordinate tools and delegate tasks between agents.",
+    "status": "Next",
+    "skills": "Tool calling · Orchestration"
+  },
+  {
+    "title": "AI Automation",
+    "description": "Connect applications with approval steps and automated workflows.",
+    "status": "",
+    "skills": "APIs · Webhooks"
+  }
+]

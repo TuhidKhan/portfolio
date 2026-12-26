@@ -1,0 +1,28 @@
+{
+  "title": "Smart Parking",
+  "description": "I use computer vision to identify open, occupied and partially occupied parking bays.",
+  "technologies": [
+    "Python",
+    "YOLO",
+    "Streamlit"
+  ],
+  "github": "https://github.com/TuhidKhan/parking_lot-space-detection",
+  "demo": "",
+  "featured": true,
+  "published": true,
+  "order": 20,
+  "caseStudy": {
+    "workflow": [
+      "Parking image",
+      "YOLOv8",
+      "Occupancy map"
+    ],
+    "sections": {
+      "The problem": "A partially blocked space can look empty in a simple vehicle count.",
+      "How it works": "A fine-tuned detector locates parking bays. The dashboard distinguishes three occupancy states so a person can review each space.",
+      "Limitations": "The result describes the supplied image. It cannot guarantee a space is still open."
+    },
+    "before": "",
+    "after": ""
+  }
+}

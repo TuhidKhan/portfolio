@@ -1,0 +1,30 @@
+{
+  "title": "Currency Recognition",
+  "description": "I classify Pakistani rupee and Afghan afghani banknotes by currency and denomination.",
+  "technologies": [
+    "Python",
+    "ResNet-50",
+    "Streamlit",
+    "Hugging Face",
+    "Netlify"
+  ],
+  "github": "https://github.com/TuhidKhan/currency-note-recognition",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 80,
+  "caseStudy": {
+    "workflow": [
+      "Note image",
+      "ResNet-50",
+      "Denomination"
+    ],
+    "sections": {
+      "The problem": "Banknote identification requires distinguishing both the currency and the value.",
+      "How it works": "The classifier uses transfer learning with ResNet-50. The project includes a local Streamlit interface and a separate hosted architecture.",
+      "Limitations": "Classification does not establish whether a note is genuine."
+    },
+    "before": "",
+    "after": ""
+  }
+}

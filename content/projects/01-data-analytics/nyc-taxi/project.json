@@ -1,0 +1,29 @@
+{
+  "title": "NYC Taxi Trip Analysis",
+  "description": "I calculate trip times from New York taxi records and compare two ways to scale trip data.",
+  "technologies": [
+    "Python",
+    "Pandas",
+    "Scikit-learn",
+    "Plotly"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/NYC_Taxi_Data_Analysis_3.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 110,
+  "caseStudy": {
+    "workflow": [
+      "Filter trips",
+      "Calculate minutes",
+      "Compare scales"
+    ],
+    "sections": {
+      "The problem": "Trip duration and distance use different units.",
+      "How it works": "I filter invalid trips, subtract pickup times from drop-off times and compare standard scaling with min-max scaling.",
+      "Limitations": "Reproducing the notebook requires the source trip CSV."
+    },
+    "before": "",
+    "after": ""
+  }
+}

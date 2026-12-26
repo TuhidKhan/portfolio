@@ -1,0 +1,29 @@
+{
+  "title": "House Price Analysis",
+  "description": "I explore housing features with matrix operations, covariance and linear regression.",
+  "technologies": [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/House_Prices_Dataset_4.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 120,
+  "caseStudy": {
+    "workflow": [
+      "Select features",
+      "Study covariance",
+      "Fit regression"
+    ],
+    "sections": {
+      "The problem": "How do housing features vary together?",
+      "How it works": "I examine covariance eigenvalues and singular value decomposition alongside a regression fit.",
+      "Limitations": "This is a linear algebra exercise using housing data."
+    },
+    "before": "",
+    "after": ""
+  }
+}

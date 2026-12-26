@@ -1,0 +1,31 @@
+{
+  "title": "CareerBridge",
+  "description": "I built a tool that drafts a résumé and cover letter from a job listing and the applicant’s background.",
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "Next.js",
+    "Tailwind CSS",
+    "Gemini",
+    "Groq"
+  ],
+  "github": "https://github.com/TuhidKhan/careerbridge-ai-resume-maker",
+  "demo": "https://careerbridge-ai-resume-maker-dd4u.vercel.app",
+  "featured": false,
+  "published": true,
+  "order": 40,
+  "caseStudy": {
+    "workflow": [
+      "Job and profile",
+      "FastAPI",
+      "Draft documents"
+    ],
+    "sections": {
+      "The problem": "Applicants need to highlight relevant experience for each opening.",
+      "How it works": "A Next.js interface sends the job and candidate details to a Python backend. If Gemini is unavailable, the backend can try Groq.",
+      "Limitations": "Applicants should check every detail before sending a draft."
+    },
+    "before": "",
+    "after": ""
+  }
+}

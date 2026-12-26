@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Data Analytics",
+    "description": "Turn messy records into clear charts and reports.",
+    "enabled": false,
+    "technology": ""
+  },
+  {
+    "title": "Machine Learning",
+    "description": "Build predictive models and test their performance on new data.",
+    "enabled": false,
+    "technology": ""
+  },
+  {
+    "title": "Computer Vision",
+    "description": "Read handwritten notes, recognize banknotes and locate objects in photos.",
+    "enabled": true,
+    "technology": ""
+  },
+  {
+    "title": "Generative AI",
+    "description": "Build document search tools and turn product photos into narrated videos.",
+    "enabled": true,
+    "technology": ""
+  },
+  {
+    "title": "AI Agents",
+    "description": "Coordinate tasks across tools with human oversight.",
+    "enabled": false,
+    "technology": ""
+  },
+  {
+    "title": "AI Automation",
+    "description": "Connect apps to automate repeated tasks.",
+    "enabled": false,
+    "technology": ""
+  },
+  {
+    "title": "Full Stack AI Development",
+    "description": "Connect a web interface to an AI model through a backend API.",
+    "enabled": true,
+    "technology": "FastAPI"
+  },
+  {
+    "title": "Deployment and Integration",
+    "description": "Connect model services to hosted web apps.",
+    "enabled": true,
+    "technology": "Netlify"
+  }
+]

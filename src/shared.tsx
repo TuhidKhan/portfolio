@@ -31,11 +31,30 @@ export type Project = {
   github: string;
   demo: string;
   image: string;
+  screenshots?: string[];
   before: string;
   after: string;
   sections: Record<string, string>;
 };
-type Profile = Record<string, string> & { history: Record<string, any[]> };
+type Profile = {
+  name: string;
+  title: string;
+  intro: string;
+  bio: string;
+  headline: string;
+  highlight: string;
+  portrait: string;
+  cv: string;
+  domain: string;
+  github: string;
+  linkedin: string;
+  email: string;
+  whatsapp: string;
+  kaggle: string;
+  available: boolean;
+  demoMode: boolean;
+  history: Record<string, any[]>;
+};
 const data = window as unknown as {
   profile: Profile;
   projects: Project[];

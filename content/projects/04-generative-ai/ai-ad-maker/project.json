@@ -1,0 +1,28 @@
+{
+  "title": "AI Ad Maker",
+  "description": "I turn one product photo and a short description into a narrated 720p video for small shops.",
+  "technologies": [
+    "Python",
+    "Node.js",
+    "FFmpeg"
+  ],
+  "github": "https://github.com/TuhidKhan/ai-ad-maker",
+  "demo": "https://ai-ad-maker.onrender.com",
+  "featured": true,
+  "published": true,
+  "order": 10,
+  "caseStudy": {
+    "workflow": [
+      "Product photo",
+      "Narration",
+      "MP4 rendering"
+    ],
+    "sections": {
+      "The problem": "Small shops may have a product photo but no video editing setup.",
+      "How it works": "FFmpeg combines the visual and audio tracks into a downloadable video.",
+      "Limitations": "The demo processes one job at a time. Access and provider spending need limits before public use."
+    },
+    "before": "",
+    "after": ""
+  }
+}

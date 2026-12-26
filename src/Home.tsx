@@ -222,7 +222,7 @@ export function Home() {
           </h2>
           <div className="grid services">
             {services.map(([title, text, enabled, t], i) => {
-              const Icon = symbols[i];
+              const Icon = symbols[i % symbols.length];
               return (
                 (enabled || p.demoMode) && (
                   <article key={i}>

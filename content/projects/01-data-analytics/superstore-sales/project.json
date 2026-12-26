@@ -1,0 +1,29 @@
+{
+  "title": "Superstore Sales and Profit",
+  "description": "I break down sales, profit and quantities by product category, region and customer segment.",
+  "technologies": [
+    "Python",
+    "Pandas",
+    "Seaborn",
+    "Plotly"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/superstore_Analysis_2.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 100,
+  "caseStudy": {
+    "workflow": [
+      "Check records",
+      "Aggregate orders",
+      "Plot totals"
+    ],
+    "sections": {
+      "The problem": "Sales totals alone can hide differences in profitability.",
+      "How it works": "I check for missing and duplicate records, then compare grouped totals down to the subcategory level.",
+      "Limitations": "These comparisons describe the orders in the dataset."
+    },
+    "before": "",
+    "after": ""
+  }
+}

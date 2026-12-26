@@ -1,0 +1,28 @@
+{
+  "title": "Rice Leaves & Review Sentiment",
+  "description": "I explore how neural networks classify rice leaf images and movie review sentiment.",
+  "technologies": [
+    "Python",
+    "TensorFlow",
+    "Keras"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/Cnn_and_Rnn_project-10.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 180,
+  "caseStudy": {
+    "workflow": [
+      "Prepare inputs",
+      "Train a CNN",
+      "Train an LSTM"
+    ],
+    "sections": {
+      "The problem": "Images and sequences of words need different input representations.",
+      "How it works": "I use a convolutional network for rice leaf images and an LSTM for IMDb reviews.",
+      "Limitations": "Each model handles one task and has its own labels."
+    },
+    "before": "",
+    "after": ""
+  }
+}

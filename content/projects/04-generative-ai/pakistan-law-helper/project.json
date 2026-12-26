@@ -1,0 +1,32 @@
+{
+  "title": "Pakistan Law Helper",
+  "description": "I built a search tool that answers questions about Pakistani law and checks the sections it cites.",
+  "technologies": [
+    "Python",
+    "Streamlit",
+    "ChromaDB",
+    "Gemini",
+    "Groq",
+    "RAG",
+    "BM25"
+  ],
+  "github": "https://github.com/TuhidKhan/pakistan-law-helper",
+  "demo": "https://pakistan-law.streamlit.app",
+  "featured": true,
+  "published": true,
+  "order": 30,
+  "caseStudy": {
+    "workflow": [
+      "Legal question",
+      "Hybrid search",
+      "Citation check"
+    ],
+    "sections": {
+      "The problem": "A fluent answer is hard to trust if the reader cannot locate its source.",
+      "How it works": "ChromaDB finds related passages and BM25 matches exact terms. Gemini or Groq generates the answer. A separate check validates section references.",
+      "Limitations": "Section checks cannot guarantee the interpretation is correct. This tool is for information only."
+    },
+    "before": "",
+    "after": ""
+  }
+}

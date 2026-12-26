@@ -4,8 +4,10 @@
   "type": "module",
   "scripts": {
     "build": "tsc --noEmit --jsx react-jsx --module esnext --moduleResolution bundler --target es2022 --skipLibCheck src/main.tsx && node tools/build.mjs",
-    "dev": "vite --host 127.0.0.1",
-    "test": "node tools/test.mjs"
+    "dev": "npm run build && vite preview --host 127.0.0.1 --outDir dist",
+    "test": "node tools/test.mjs",
+    "pages": "npm run build && node tools/build.mjs --pages",
+    "test:pages": "node tools/test.mjs --pages"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",

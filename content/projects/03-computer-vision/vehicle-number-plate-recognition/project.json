@@ -1,0 +1,29 @@
+{
+  "title": "Number Plate Reader",
+  "description": "I built an app that locates vehicle plates and reads the registration text.",
+  "technologies": [
+    "Python",
+    "YOLO",
+    "OCR",
+    "Streamlit"
+  ],
+  "github": "https://github.com/TuhidKhan/vehicle-number-plate-recognition",
+  "demo": "https://vehicle-number-plate-recognition.streamlit.app",
+  "featured": false,
+  "published": true,
+  "order": 70,
+  "caseStudy": {
+    "workflow": [
+      "Vehicle photo",
+      "Crop and enhance",
+      "OCR"
+    ],
+    "sections": {
+      "The problem": "A registration plate often occupies only a small area of a vehicle photo.",
+      "How it works": "A pretrained YOLO11s detector finds plates. The application crops each region and enhances it before text recognition.",
+      "Limitations": "Blur and glare can obscure individual characters."
+    },
+    "before": "",
+    "after": ""
+  }
+}

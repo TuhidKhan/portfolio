@@ -1,0 +1,28 @@
+{
+  "title": "Healthcare Cost Prediction",
+  "description": "I compare regression approaches for estimating insurance charges from tabular data.",
+  "technologies": [
+    "Python",
+    "Pandas",
+    "Scikit-learn"
+  ],
+  "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/Healthcare_Cost_Prediction_project_8.ipynb",
+  "demo": "",
+  "featured": false,
+  "published": true,
+  "order": 160,
+  "caseStudy": {
+    "workflow": [
+      "Fill missing values",
+      "Encode categories",
+      "Fit models"
+    ],
+    "sections": {
+      "The problem": "Insurance records combine numerical and categorical fields.",
+      "How it works": "I prepare the columns and explore linear, Ridge and Lasso regression alongside polynomial features.",
+      "Limitations": "The estimates depend on the insurance data used for training."
+    },
+    "before": "",
+    "after": ""
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "My new project",
+  "description": "Describe what you built.",
+  "technologies": [],
+  "github": "",
+  "demo": "",
+  "featured": false,
+  "published": false,
+  "order": 90,
+  "caseStudy": {
+    "workflow": [],
+    "sections": {
+      "The problem": "",
+      "How it works": "",
+      "Limitations": ""
+    },
+    "before": "",
+    "after": ""
+  }
+}
