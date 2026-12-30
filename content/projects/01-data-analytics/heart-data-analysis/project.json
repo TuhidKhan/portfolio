@@ -1,13 +1,13 @@
 {
   "title": "Heart Disease Data Analysis",
-  "description": "I explore distributions and relationships in a heart disease dataset using descriptive statistics.",
+  "description": "I explored a heart disease dataset to see how the recorded measurements are distributed and which variables move together. Comparing Pearson and Spearman correlations helps distinguish linear relationships from patterns that follow a consistent ranking. The results describe the sample and cannot establish an individual diagnosis.",
   "technologies": [
     "Python",
     "Pandas",
     "Seaborn"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/Heart_Disease_Dataset_Analysis_5.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=heart-data-analysis",
   "featured": false,
   "published": true,
   "order": 130,
@@ -24,5 +24,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Physical red anatomical heart teaching model with a wide transparent panel of red and blue scatter plot dots and a bell curve."
 }

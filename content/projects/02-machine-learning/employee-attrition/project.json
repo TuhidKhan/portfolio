@@ -1,13 +1,13 @@
 {
   "title": "Employee Attrition Models",
-  "description": "I compare four classifiers on an employee attrition dataset using five-fold cross-validation.",
+  "description": "I compared four classifiers to see how consistently they identify employee departures in a historical HR dataset. The notebook evaluates logistic regression, nearest neighbors, random forest and XGBoost across five folds. The comparison shows how results vary across samples without assigning a reason for any individual departure.",
   "technologies": [
     "Python",
     "Scikit-learn",
     "XGBoost"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/HR_Attrition_Project_07.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=employee-attrition",
   "featured": false,
   "published": true,
   "order": 150,
@@ -24,5 +24,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A row of satin blue human shaped desk tokens and one orange token separating from the group along a dashed curved path."
 }

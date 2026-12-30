@@ -1,6 +1,6 @@
 {
   "title": "NYC Taxi Trip Analysis",
-  "description": "I calculate trip times from New York taxi records and compare two ways to scale trip data.",
+  "description": "A long taxi ride can mean a greater distance or more time in traffic. I cleaned trip records, calculated elapsed minutes from pickup and drop-off times and compared distance with duration. The analysis also shows how two scaling methods change the way these measurements can be compared.",
   "technologies": [
     "Python",
     "Pandas",
@@ -8,7 +8,7 @@
     "Plotly"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/NYC_Taxi_Data_Analysis_3.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=nyc-taxi",
   "featured": false,
   "published": true,
   "order": 110,
@@ -21,9 +21,10 @@
     "sections": {
       "The problem": "Trip duration and distance use different units.",
       "How it works": "I filter invalid trips, subtract pickup times from drop-off times and compare standard scaling with min-max scaling.",
-      "Limitations": "Reproducing the notebook requires the source trip CSV."
+      "Limitations": "The original trip file is absent. The demo labels its synthetic examples and accepts de-identified trip CSVs."
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "High angle yellow NYC cab on a miniature city block with grey skyscrapers."
 }

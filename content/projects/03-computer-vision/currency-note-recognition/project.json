@@ -1,6 +1,6 @@
 {
   "title": "Currency Recognition",
-  "description": "I classify Pakistani rupee and Afghan afghani banknotes by currency and denomination.",
+  "description": "Pakistani rupee and Afghan afghani notes come in several denominations. I adapted a ResNet-50 image classifier to compare a photograph with the classes it learned during training. The ranked matches help a reviewer see which notes look similar to the model. The classifier cannot verify authenticity.",
   "technologies": [
     "Python",
     "ResNet-50",
@@ -9,7 +9,7 @@
     "Netlify"
   ],
   "github": "https://github.com/TuhidKhan/currency-note-recognition",
-  "demo": "",
+  "demo": "https://tuhidkhan-currency.streamlit.app/",
   "featured": false,
   "published": true,
   "order": 80,
@@ -26,5 +26,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Stack of abstract non-legal-tender patterned banknotes in jade and purple on a dark tabletop."
 }

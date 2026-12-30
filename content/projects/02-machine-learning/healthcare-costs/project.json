@@ -1,13 +1,13 @@
 {
   "title": "Healthcare Cost Prediction",
-  "description": "I compare regression approaches for estimating insurance charges from tabular data.",
+  "description": "I investigated how well regression models can estimate the insurance charges recorded in a sample of policyholders. I prepared missing values and categorical fields, then compared linear, polynomial and regularized approaches. Comparing estimates with recorded charges shows where a simple model can miss larger expenses.",
   "technologies": [
     "Python",
     "Pandas",
     "Scikit-learn"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/Healthcare_Cost_Prediction_project_8.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=healthcare-costs",
   "featured": false,
   "published": true,
   "order": 160,
@@ -24,5 +24,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A polished dark teal stethoscope looping around warm brass coin stacks."
 }

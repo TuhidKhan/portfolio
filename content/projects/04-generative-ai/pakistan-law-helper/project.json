@@ -1,6 +1,6 @@
 {
   "title": "Pakistan Law Helper",
-  "description": "I built a search tool that answers questions about Pakistani law and checks the sections it cites.",
+  "description": "I built a search tool for people who have a question about Pakistani law but don’t know which section to read. It combines keyword search with passage similarity and checks references in the generated answer. Readers can inspect the source text when a match is available.",
   "technologies": [
     "Python",
     "Streamlit",
@@ -24,9 +24,10 @@
     "sections": {
       "The problem": "A fluent answer is hard to trust if the reader cannot locate its source.",
       "How it works": "ChromaDB finds related passages and BM25 matches exact terms. Gemini or Groq generates the answer. A separate check validates section references.",
-      "Limitations": "Section checks cannot guarantee the interpretation is correct. This tool is for information only."
+      "Limitations": "The collection is incomplete and a query can return no matching section. Always verify citations against the original text."
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Elegant brass scales of justice on two dark emerald leather law volumes."
 }

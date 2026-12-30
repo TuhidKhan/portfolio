@@ -1,6 +1,6 @@
 {
   "title": "House Price Analysis",
-  "description": "I explore housing features with matrix operations, covariance and linear regression.",
+  "description": "Housing records often describe the same property from several angles. I used covariance, matrix decomposition and a linear regression fit to study how measurements such as living area and room count relate to one another and to sale price. The analysis highlights features that carry overlapping information.",
   "technologies": [
     "Python",
     "Pandas",
@@ -8,7 +8,7 @@
     "Scikit-learn"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/House_Prices_Dataset_4.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=house-price-analysis",
   "featured": false,
   "published": true,
   "order": 120,
@@ -25,5 +25,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Detailed architectural scale model of a contemporary wood and concrete house on layered blue floor plans."
 }

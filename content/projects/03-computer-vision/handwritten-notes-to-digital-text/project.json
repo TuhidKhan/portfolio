@@ -1,6 +1,6 @@
 {
   "title": "Handwriting to Text",
-  "description": "I convert photos of handwritten notes into searchable, editable text.",
+  "description": "I built a way to turn a photo of handwritten notes into text that can be copied and corrected. OpenCV prepares the image and EasyOCR reads the writing. The original image stays useful for checking the transcription, especially when joined letters or uneven spacing confuse the reader.",
   "technologies": [
     "Python",
     "OpenCV",
@@ -21,9 +21,10 @@
     "sections": {
       "The problem": "Handwritten notes are difficult to search or reuse in a document.",
       "How it works": "OpenCV prepares the image before EasyOCR recognizes the writing. The result can be edited instead of retyping the whole page.",
-      "Limitations": "Unclear handwriting can lead to recognition errors."
+      "Limitations": "Handwriting can be misread even when processing completes. On SAMPLE_01 the app reported 32% average confidence and much of the transcript differed from the reference. Check the image before using the text."
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A half-open spiral ruled notebook with loose pen strokes."
 }

@@ -1,6 +1,6 @@
 {
   "title": "CareerBridge",
-  "description": "I built a tool that drafts a résumé and cover letter from a job listing and the applicant’s background.",
+  "description": "CareerBridge helps applicants connect their experience to the requirements in a job posting. It takes the applicant’s background and the job description, then drafts a résumé and a cover letter. Applicants can review how the drafts describe their work and revise the wording before applying.",
   "technologies": [
     "Python",
     "FastAPI",
@@ -27,5 +27,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A refined stack of cream resume sheets with an abstract headshot silhouette and short embossed line impressions."
 }

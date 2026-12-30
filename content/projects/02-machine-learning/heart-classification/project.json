@@ -1,13 +1,13 @@
 {
   "title": "Heart Disease Classification",
-  "description": "I train a logistic regression classifier and examine its errors with a confusion matrix.",
+  "description": "A single accuracy figure can conceal very different kinds of mistakes. I trained a logistic regression model on standardized heart dataset features and compared its predictions with held-out labels. A confusion matrix separates missed positive records from false alarms, making the model’s limitations easier to inspect.",
   "technologies": [
     "Python",
     "Pandas",
     "Scikit-learn"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/heart_disease_ml_6.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=heart-classification",
   "featured": false,
   "published": true,
   "order": 140,
@@ -20,9 +20,10 @@
     "sections": {
       "The problem": "How can I distinguish different types of classification errors?",
       "How it works": "I split the records into training and test sets, scale the features and compare predictions with the recorded labels.",
-      "Limitations": "This is a learning exercise without clinical validation."
+      "Limitations": "For learning only. Scaling before the split can inflate performance. The interactive refit uses a fixed split because the notebook did not record one."
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A white desktop ECG monitor with a raised red pulse trace splitting into two small classification tiles."
 }

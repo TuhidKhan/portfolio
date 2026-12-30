@@ -1,13 +1,13 @@
 {
   "title": "Smart Parking",
-  "description": "I use computer vision to identify open, occupied and partially occupied parking bays.",
+  "description": "Finding an open space in a crowded parking photo takes time, especially when cars straddle the markings. I trained a detector to locate bays and distinguish empty, occupied and partially occupied spaces. The annotated view and counts let a reviewer check individual decisions against the original image.",
   "technologies": [
     "Python",
     "YOLO",
     "Streamlit"
   ],
   "github": "https://github.com/TuhidKhan/parking_lot-space-detection",
-  "demo": "",
+  "demo": "https://tuhidkhan-smart-parking.streamlit.app/",
   "featured": true,
   "published": true,
   "order": 20,
@@ -24,5 +24,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Elevated three-quarter view of a tiny detailed asphalt parking plaza with silver and orange realistic cars between white lines."
 }

@@ -90,3 +90,9 @@ Use the existing TuhidKhan/portfolio checkout on main. Do not initialize another
 4. Review `git status --short`. For a content-only change run `git add -- content docs`. Check `git diff --cached --stat` and the staged changes in VS Code. Everything committed is public, including unpublished project files. Exclude credentials, private drafts and unrelated files.
 5. Run `git commit -m "Update portfolio projects"` and then `git push origin main`. Never force push. If rejected, reconcile the remote changes first.
 6. One time only, in GitHub Settings → Pages select Deploy from a branch, main and /docs, then Save. After deployment open https://tuhidkhan.github.io/portfolio/ and check Explore All Projects and the edited card. Later pushes with updated docs trigger a new deployment. InfinityFree remains separate.
+
+## Hosted project links
+
+Each card still reads demo and github from its own project.json. The eleven mentorship URLs open named views of the same Data Studio deployment. Keep the ?project= value when copying links. For example, https://tuhidkhan-data-studio.streamlit.app/?project=healthcare-costs opens the insurance model. The Streamlit code lives in the mentorship repository, at app.py on main. The three new vision demos use studio.py in their respective repositories.
+
+For new artwork replace cover.webp with a 1600 × 900 WebP, then describe the subject briefly in coverAlt. Leave the bottom right clear for Preview. Always open the hosted view before setting demo. Empty strings hide missing links.

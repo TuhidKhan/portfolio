@@ -1,6 +1,6 @@
 {
   "title": "Number Plate Reader",
-  "description": "I built an app that locates vehicle plates and reads the registration text.",
+  "description": "This project separates two tasks that often get confused when reading a vehicle registration. A detector first locates the plate, then the application crops and enhances that region for character recognition. You can compare the proposed registration with the image to catch errors caused by glare or blur.",
   "technologies": [
     "Python",
     "YOLO",
@@ -25,5 +25,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Low angle rear close up of a metallic petrol blue sedan in a dark showroom."
 }

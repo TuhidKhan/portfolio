@@ -15,7 +15,7 @@ export function Art({
         loading="lazy"
         src={a.image}
         onError={() => setBroken(a.image)}
-        alt={a.title}
+        alt={a.coverAlt || a.title}
       />
     );
   const known = [

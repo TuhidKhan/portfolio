@@ -1,6 +1,6 @@
 {
   "title": "Social Media Content Rewriter",
-  "description": "I built BuzzReach to turn one article into an X thread, a LinkedIn post and an email newsletter.",
+  "description": "BuzzReach takes a single article and turns it into three drafts for different audiences. I wrote separate prompts for an X thread, a LinkedIn post and an email newsletter. You can compare the formats in separate tabs and check each draft against the original before sharing.",
   "technologies": [
     "Python",
     "Streamlit",
@@ -26,5 +26,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A folded white newsprint sheet with embossed lines fanning out into three physical objects."
 }

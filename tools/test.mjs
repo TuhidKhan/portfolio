@@ -114,14 +114,12 @@ try {
     counts.push(await count());
   }
   assert.equal(await count(), projects.length);
-  const rows = await page
-    .locator("article")
-    .evaluateAll((items) =>
-      items.map((a) => ({
-        title: a.querySelector("h3").innerText,
-        links: [...a.querySelectorAll("a")].map((l) => l.getAttribute("href")),
-      })),
-    );
+  const rows = await page.locator("article").evaluateAll((items) =>
+    items.map((a) => ({
+      title: a.querySelector("h3").innerText,
+      links: [...a.querySelectorAll("a")].map((l) => l.getAttribute("href")),
+    })),
+  );
   console.log(counts);
   for (const p of projects) {
     const row = rows.find((r) => r.title === p.title);
@@ -138,11 +136,81 @@ try {
       ),
     );
   }
+  for (const width of [375, 1366]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.evaluate(() => document.fonts.ready);
+    await page.locator("article img.art").evaluateAll(async (images) => {
+      await Promise.all(
+        images.map((img) => {
+          img.loading = "eager";
+          return img.decode();
+        }),
+      );
+    });
+    assert(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    );
+    const details = await page.locator("article").evaluateAll((nodes) =>
+      nodes.map((n) => {
+        const img = n.querySelector("img.art"),
+          desc = n.querySelector("p");
+        return [
+          n.querySelector("h3").textContent,
+          img?.naturalWidth,
+          img?.naturalHeight,
+          img?.alt,
+          desc.textContent,
+          desc.scrollHeight <= desc.clientHeight + 1,
+        ];
+      }),
+    );
+    for (const [title, w, h, alt, summary, unclipped] of details) {
+      const item = projects.find((x) => x.title === title);
+      if (item.image) assert(w && h && alt, title);
+      assert.equal(summary, item.summary);
+      assert(unclipped, title);
+    }
+    console.log(
+      width,
+      "px:",
+      details.filter((x) => x[1] === 1600 && x[2] === 900).length,
+      "1600x900 covers",
+    );
+    if (process.env.PORTFOLIO_QA) {
+      await page.screenshot({
+        path: process.env.PORTFOLIO_QA + "/gallery-" + width + ".png",
+        fullPage: true,
+      });
+    }
+    if (width === 375) await click("header button");
+  }
+  for (const p of projects) {
+    await page
+      .getByRole("button", { name: "Quick preview " + p.title, exact: true })
+      .click();
+    assert.equal(await page.innerText("dialog h3"), p.title);
+    assert.equal(await page.textContent("dialog p"), p.summary);
+    await page.keyboard.press("Escape");
+  }
+  await page.setViewportSize({ width: 375, height: 810 });
+
   console.log("Verified all card links");
   if (process.env.QA_REPORT)
     await (
       await import("node:fs/promises")
     ).writeFile(process.env.QA_REPORT, JSON.stringify(rows));
+
+  await page.goto(base + "index.html?view=projects");
+  for (let phase = 1; phase <= phases.length; phase++) {
+    await page.locator(".tabs button").nth(phase).click();
+    const expected = list.filter((p) => p.phase === phase);
+    assert.equal(await count(), Math.min(6, expected.length));
+    for (const title of await page.locator("article h3").allTextContents())
+      assert(expected.some((p) => p.title === title));
+  }
+  console.log("All category filters passed");
 
   for (const file of window.projects) {
     await page.goto(base + "index.html" + "?project=" + file.slug);
@@ -161,4 +229,3 @@ try {
   await browser.close();
   if (server) await server.close();
 }
-

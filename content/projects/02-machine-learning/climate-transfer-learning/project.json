@@ -1,6 +1,6 @@
 {
   "title": "Climate Forecasting & Transfer Learning",
-  "description": "I forecast Delhi mean temperatures and explore transfer learning for images in a second exercise.",
+  "description": "I compared approaches to forecasting Delhi’s daily mean temperature using historical weather observations. The notebook explores ARIMA, seasonal ARIMA and Prophet to see how forecasts follow changes over time. A separate image classification exercise shows how MobileNetV2 features can be reused for a different task.",
   "technologies": [
     "Python",
     "statsmodels",
@@ -8,7 +8,7 @@
     "TensorFlow"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/time_series_AND_transfer_learning_project_11.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=climate-transfer-learning",
   "featured": false,
   "published": true,
   "order": 190,
@@ -21,9 +21,10 @@
     "sections": {
       "The problem": "How can I model seasonal data and reuse a pretrained image network?",
       "How it works": "I explore ARIMA, SARIMA and Prophet on climate data. A separate exercise uses MobileNetV2 for image classification.",
-      "Limitations": "The image model is independent of the temperature forecasts."
+      "Limitations": "Explore observed temperatures and the original test errors. The demo does not forecast new dates or classify uploaded images."
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Miniature Indian city with India Gate in warm sandstone under a soft sculpted raincloud and sunlight."
 }

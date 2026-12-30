@@ -1,6 +1,6 @@
 {
   "title": "Student Performance Analysis",
-  "description": "I compare math, reading and writing scores by test preparation and parental education.",
+  "description": "Do the same groups score similarly in math, reading and writing? I cleaned student assessment records and compared subject averages by test preparation and parental education. Looking at the three subjects together reveals where group differences are concentrated without assuming that preparation alone caused them.",
   "technologies": [
     "Python",
     "Pandas",
@@ -8,7 +8,7 @@
     "Matplotlib"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/student_performence_Analysis_1.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=student-performance",
   "featured": false,
   "published": true,
   "order": 90,
@@ -25,5 +25,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Matte navy graduation cap with amber tassel resting on a stack of exam papers with checked circles."
 }

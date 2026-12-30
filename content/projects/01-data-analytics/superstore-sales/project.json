@@ -1,6 +1,6 @@
 {
   "title": "Superstore Sales and Profit",
-  "description": "I break down sales, profit and quantities by product category, region and customer segment.",
+  "description": "High sales can hide losses on individual products. I grouped retail orders by region, customer segment and product category, then compared revenue, profit and units sold. Breaking the totals down by subcategory makes it easier to identify which parts of the business warrant a closer look.",
   "technologies": [
     "Python",
     "Pandas",
@@ -8,7 +8,7 @@
     "Plotly"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/superstore_Analysis_2.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=superstore-sales",
   "featured": false,
   "published": true,
   "order": 100,
@@ -25,5 +25,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A tiny chrome shopping cart carrying colored packages on a coral counter."
 }

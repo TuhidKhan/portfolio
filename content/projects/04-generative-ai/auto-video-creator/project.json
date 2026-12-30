@@ -1,6 +1,6 @@
 {
   "title": "Auto Video Creator",
-  "description": "I turn a tech topic into an editable script and a narrated vertical video.",
+  "description": "A short technology explainer starts with a topic and a script that the creator can edit. I connected script drafting, narration and animation in a single workflow. Once the creator approves the wording, the application renders a vertical video in the background for review.",
   "technologies": [
     "React",
     "Node.js",
@@ -26,5 +26,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A vertical smartphone displaying a dramatic orange satellite orbiting earth."
 }

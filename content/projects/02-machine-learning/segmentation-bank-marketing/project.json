@@ -1,6 +1,6 @@
 {
   "title": "Customer Segmentation & Bank Marketing",
-  "description": "I group mall customers by income and spending, then explore bank marketing responses in a separate exercise.",
+  "description": "How does finding groups differ from predicting a known outcome? I used income and spending scores to group mall customers with a Gaussian mixture model. In a separate bank marketing exercise, I trained a neural network to classify deposit responses and examined how its predictions compared with recorded outcomes.",
   "technologies": [
     "Python",
     "Scikit-learn",
@@ -8,7 +8,7 @@
     "Keras"
   ],
   "github": "https://github.com/TuhidKhan/Six-Month_Mentorship_Program_Weekly_project/blob/main/Data_Analysis_Projects/unsup_and_deep_project_9.ipynb",
-  "demo": "",
+  "demo": "https://tuhidkhan-data-studio.streamlit.app/?project=segmentation-bank-marketing",
   "featured": false,
   "published": true,
   "order": 170,
@@ -25,5 +25,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Three distinct little islands of polished colored customer pins clustered on an ivory acrylic coordinate plane next to a small neoclassical miniature marble bank."
 }

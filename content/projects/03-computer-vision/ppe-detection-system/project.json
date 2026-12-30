@@ -1,6 +1,6 @@
 {
   "title": "SafeSite AI",
-  "description": "I built a visual review tool for spotting protective equipment in workplace photos.",
+  "description": "SafeSite AI helps a reviewer examine workplace photos for visible protective equipment. A trained detector locates items in the image and returns marked regions for inspection. The markings give the reviewer specific areas to check, particularly where an object is partly hidden or difficult to identify.",
   "technologies": [
     "Python",
     "YOLO",
@@ -8,7 +8,7 @@
     "Netlify"
   ],
   "github": "https://github.com/TuhidKhan/ppe-detection-system",
-  "demo": "",
+  "demo": "https://tuhidkhan-safesite.streamlit.app/",
   "featured": false,
   "published": true,
   "order": 60,
@@ -25,5 +25,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "Yellow safety helmet."
 }

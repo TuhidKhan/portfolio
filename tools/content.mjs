@@ -179,6 +179,7 @@ export function collect(root = "content") {
         order: Number.isFinite(card.order) ? card.order : 9999,
         verified: true,
         image,
+        coverAlt: card.coverAlt || card.title,
         flow: study.workflow || [],
         sections,
         before: pair ? shots.get(study.before) : "",

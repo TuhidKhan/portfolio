@@ -1,6 +1,6 @@
 {
   "title": "AI Ad Maker",
-  "description": "I turn one product photo and a short description into a narrated 720p video for small shops.",
+  "description": "A shop owner can start with a single product photo and a short description. I built a workflow that turns those inputs into a script, narration and a downloadable video ad. The owner can review the wording and voice before committing to a final render.",
   "technologies": [
     "Python",
     "Node.js",
@@ -24,5 +24,6 @@
     },
     "before": "",
     "after": ""
-  }
+  },
+  "coverAlt": "A camera filming an orange skincare bottle under studio lights beside a filmstrip."
 }

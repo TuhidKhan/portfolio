@@ -20,6 +20,7 @@ import {
 declare const LOGOS: Record<string, string>;
 
 export type Project = {
+  coverAlt?: string;
   slug: string;
   title: string;
   phase: number;
