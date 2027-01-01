@@ -128,6 +128,7 @@ const names = [
   "fastapi",
   "tailwind css",
   "netlify",
+  "vercel",
   "ffmpeg",
   "node.js",
   "google gemini",

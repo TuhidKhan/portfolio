@@ -5,11 +5,11 @@
     "Python",
     "YOLO",
     "FastAPI",
-    "Netlify",
-    "Streamlit"
+    "OpenCV",
+    "Vercel"
   ],
   "github": "https://github.com/TuhidKhan/ppe-detection-system",
-  "demo": "https://tuhidkhan-safesite.streamlit.app/",
+  "demo": "https://ppe-detection-system-opal.vercel.app/",
   "featured": false,
   "published": true,
   "order": 60,
@@ -21,8 +21,8 @@
     ],
     "sections": {
       "The problem": "Reviewing site photos manually makes it easy to miss protective equipment.",
-      "How it works": "The web interface sends an image to a FastAPI service. The detector identifies visible equipment for a reviewer.",
-      "Limitations": "Hidden equipment may go undetected. A person must review safety decisions."
+      "How it works": "The original web interface and FastAPI service run together on Vercel. OpenCV runs the exported YOLOv8 model and returns an annotated image with predictions for helmets, heads and people.",
+      "Limitations": "The model can miss hidden equipment and mistake simple shapes for helmets. In a test, it labeled a yellow circle as a helmet. Review every prediction manually. This demo cannot certify workplace safety."
     },
     "before": "",
     "after": ""

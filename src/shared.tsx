@@ -139,7 +139,7 @@ export function TechnologyMark({ name }: { name: string }) {
         alt=""
       />
     );
-  if (name === "YOLO" || name === "FFmpeg")
+  if (name === "YOLO" || name === "FFmpeg" || name === "Vercel")
     return (
       <span aria-hidden className={"mark mark-" + id}>
         <Logo name={name} />
