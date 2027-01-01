@@ -1,12 +1,32 @@
 {
-  "Experience": [],
-  "Education": [],
-  "Mentorship": [
+  "Experience": [
     {
       "organization": "DevSil",
-      "role": "AI and Data Science Mentorship Program",
-      "description": "I’ve completed Generative AI. My next phase is AI Agents."
+      "role": "AI and Data Science Mentee",
+      "start": "July 2026",
+      "end": "Present",
+      "description": "I built dashboards, evaluated machine learning models and deployed AI apps for parking space detection and Pakistani law research. I’m now studying agentic AI at DevSil.",
+      "credential": "https://tuhidkhan.github.io/portfolio/index.html?view=projects",
+      "label": "Explore my projects"
     }
   ],
+  "Education": [
+    {
+      "organization": "Hazara University",
+      "role": "BS Computer Science",
+      "description": "Fifth semester. Expected graduation in 2028."
+    },
+    {
+      "organization": "Sadiq Public High School & College",
+      "role": "FSc",
+      "description": "Issori, Mir Ali, North Waziristan"
+    },
+    {
+      "organization": "Islamia Model School and College",
+      "role": "Matric",
+      "description": "Eidak, Mir Ali, North Waziristan"
+    }
+  ],
+  "Mentorship": [],
   "Certifications": []
 }

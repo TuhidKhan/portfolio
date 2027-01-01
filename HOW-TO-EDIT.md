@@ -9,6 +9,7 @@
 | Name, headline, intro, about text, availability, domain | profile.json |
 | GitHub, LinkedIn, public email, WhatsApp, Kaggle | social.json |
 | Education, experience, mentorship and certificates | background.json |
+| CV summary, selected project slugs and skills | cv.json |
 | Technology groups | skills.json |
 | Services and which ones appear | services.json |
 | Six phases, status and descriptions | journey.json |
@@ -49,7 +50,7 @@ Set "published" to false to hide a project. To delete, back it up and remove its
 
 ## Personal details
 
-- Replace personal/portrait.jpg with a JPEG using the same name. Supply personal/cv.pdf to display Download CV. Remove that PDF to hide the button. Only put public information in these files.
+- Replace personal/portrait.jpg with a JPEG using the same name. To refresh the CV after changing your details, edit content/cv.json and run `node tools/cv.mjs` from the project root with Microsoft Edge installed. This replaces content/personal/cv.pdf using your profile, education, experience and project links. Check the PDF before rebuilding. You can also supply your own PDF instead or remove it to hide Download CV. Only put public information in these files.
 - Add a public email in social.json to enable email actions. Use international digits only for WhatsApp. Blank fields hide those links.
 - In background.json, copy the existing mentorship entry into the appropriate array and edit it. Optional fields include start, end, description, skills, credential (URL) and image (filename inside personal/). Empty arrays are hidden.
 - Keep demoMode false for normal publishing. Setting it true includes the original 24 sample ideas, clearly labeled.

@@ -38,6 +38,24 @@ try {
       "https://tuhidkhan.github.io/portfolio/",
     );
   const click = (s) => page.locator(s).first().click();
+  const email = page.locator("footer .footer-email");
+  if (await email.count()) {
+    const address = "mailto:" + (await email.innerText()).trim();
+    assert.equal(await email.getAttribute("href"), address);
+    for (const selector of [".photo .btn", ".hire"]) {
+      if (selector === ".photo .btn" && !(await page.locator(selector).count())) continue;
+      assert.equal((await page.locator(selector).first().getAttribute("href")).split("?")[0], address);
+    }
+  }
+  for (const tab of await page.locator(".stack .tabs button").all()) {
+    await tab.click();
+    assert(await page.locator(".chips a").evaluateAll(async links => {
+      await Promise.all(links.map(a => a.querySelector("img")?.decode()));
+      return links.length > 0 && links.every(a => a.querySelector("svg,img"));
+    }));
+  }
+  await click(".stack .tabs button");
+  await page.evaluate(() => window.scrollTo({top:0,behavior:"instant"}));
   for (const width of [320, 375, 430, 768, 1024, 1280, 1440, 1920]) {
     await page.setViewportSize({ width, height: 850 });
     await page.evaluate(() => document.fonts.ready);
@@ -59,6 +77,11 @@ try {
     pages ? "../docs/assets/js/content.js" : "../dist/assets/js/content.js"
   );
   const { profile, projects, phases, samples } = window;
+  if (profile.kaggle) {
+    const kaggle = page.locator('.hero a[aria-label="Kaggle"]');
+    assert.equal(await kaggle.getAttribute("href"), profile.kaggle);
+    assert(await kaggle.locator("svg path").count());
+  }
   const list = profile.demoMode ? [...projects, ...samples] : projects;
   const featured = list.filter((x) => x.featured).slice(0, 3);
   if (featured.length) {

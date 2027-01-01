@@ -10,7 +10,8 @@ import {
   groups,
   projects,
   Project,
-  Logo,
+  TechnologyMark,
+  hireLink,
   Social,
   cv,
 } from "./shared";
@@ -43,7 +44,7 @@ function Stack() {
                     : "index.html?view=projects&tech=" + enc(t)
                 }
               >
-                <Logo name={t} />
+                <TechnologyMark name={t} />
                 {t}
               </a>
             ))}
@@ -60,6 +61,7 @@ type Entry = {
   skills?: string;
   description?: string;
   credential?: string;
+  label?: string;
   image?: string;
 };
 function History() {
@@ -68,18 +70,24 @@ function History() {
       {Object.entries(p.history).map(
         ([title, items]) =>
           items.length > 0 && (
-            <div className="history" key={title}>
-              <small>{title}</small>
+            <div className="history" id={title.toLowerCase()} key={title}>
+              <small>
+                {title === "Education" ? "Academic journey" : title}
+              </small>
               {items.map((a: Entry, i: number) => (
-                <div key={i}>
+                <div key={i} className="record">
                   <h3>{a.organization}</h3>
-                  {a.role}
-                  <p>{[a.start, a.end].filter(Boolean).join(" – ")}</p>
-                  <p>{a.description}</p>
+                  <strong>{a.role}</strong>
+                  {(a.start || a.end) && (
+                    <p className="date">
+                      {[a.start, a.end].filter(Boolean).join(" – ")}
+                    </p>
+                  )}
+                  {a.description && <p>{a.description}</p>}
                   {a.skills}
                   {a.credential && (
                     <a className="link" href={a.credential}>
-                      Credential ↗
+                      {a.label || "Credential"} ↗
                     </a>
                   )}
                   {a.image && <img width="200" src={a.image} alt={a.role} />}
@@ -167,10 +175,10 @@ export function Home() {
           <h1>
             {p.headline}
             <br />
-            into <em>{p.highlight}</em>
+            <em>{p.highlight}</em>
           </h1>
           <p>
-            I’m <strong>{p.name}</strong>, a {p.title} {p.intro}
+            I’m <strong>{p.name}</strong>. {p.intro}
           </p>
           <div className="flex actions">
             <a className="btn primary" href="#work">
@@ -193,8 +201,8 @@ export function Home() {
             fetchPriority="high"
           />
           {p.available && (
-            <a href="#contact" className="btn">
-              Available for work
+            <a href={hireLink} className="btn">
+              Open to Projects
             </a>
           )}
         </div>
@@ -205,10 +213,7 @@ export function Home() {
         <h2>
           Featured projects<b>.</b>
         </h2>
-        <p>
-          A selection of the problems I’ve explored and the applications I’ve
-          built.
-        </p>
+        <p>Try a live demo or open a case study to see how I built it.</p>
         <Cards list={featured} />
         <a className="btn primary center" href="index.html?view=projects">
           Explore All Projects ({projects.length}) <ArrowRight />
@@ -227,7 +232,12 @@ export function Home() {
                 (enabled || p.demoMode) && (
                   <article key={i}>
                     <div className="bar">
-                      <Icon />0{i + 1}
+                      <Icon />
+                      {String(
+                        services
+                          .slice(0, i + 1)
+                          .filter((s) => s[2] || p.demoMode).length,
+                      ).padStart(2, "0")}
                     </div>
                     <h3>
                       {!enabled ? "Sample · " : ""}
@@ -292,8 +302,12 @@ export function Home() {
               About me<b>.</b>
             </h2>
             <p>{p.bio}</p>
-            {cv}
-            <History />
+            <div className="actions flex">
+              {cv}
+              <a className="link" href="#background">
+                Education &amp; experience <ArrowDown />
+              </a>
+            </div>
           </div>
           <div>
             <h3>How I approach a project</h3>
@@ -311,6 +325,13 @@ export function Home() {
             ))}
           </div>
         </div>
+      </section>
+      <section className="wrap background" id="background">
+        <small>Education &amp; experience</small>
+        <h2>
+          My background<b>.</b>
+        </h2>
+        <History />
       </section>
       <Contact />
     </>

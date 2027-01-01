@@ -72,6 +72,11 @@ createRoot(document.getElementById("root")!).render(
             {p.title} · © {new Date().getFullYear()}
           </p>
         </div>
+        {p.email && (
+          <a className="footer-email" href={"mailto:" + p.email}>
+            {p.email}
+          </a>
+        )}
         <Social />
         <a href="#top">
           Back to top <ArrowUp />

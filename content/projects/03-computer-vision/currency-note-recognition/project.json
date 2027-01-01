@@ -6,7 +6,8 @@
     "ResNet-50",
     "Streamlit",
     "Hugging Face",
-    "Netlify"
+    "Netlify",
+    "PyTorch"
   ],
   "github": "https://github.com/TuhidKhan/currency-note-recognition",
   "demo": "https://tuhidkhan-currency.streamlit.app/",

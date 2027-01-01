@@ -1,24 +1,41 @@
 {
   "AI & Data": [
     "Python",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "TensorFlow",
+    "Keras",
+    "XGBoost",
+    "PyTorch",
     "OpenCV",
     "YOLO",
     "EasyOCR",
     "ResNet-50",
     "OCR"
   ],
+  "Visualization": [
+    "Matplotlib",
+    "Seaborn",
+    "Plotly",
+    "statsmodels",
+    "Prophet"
+  ],
   "Generative AI & Agents": [
     "Gemini",
     "Groq",
-    "RAG",
+    "LangChain",
     "ChromaDB",
+    "RAG",
     "BM25"
   ],
   "Development": [
+    "React",
     "Next.js",
     "FastAPI",
     "Streamlit",
     "Node.js",
+    "Express",
     "Tailwind CSS"
   ],
   "Automation & Integrations": [

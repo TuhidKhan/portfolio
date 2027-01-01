@@ -1,25 +1,25 @@
 [
   {
     "title": "Data Analytics",
-    "description": "Turn messy records into clear charts and reports.",
-    "enabled": false,
+    "description": "Find where sales grow and where margins slip with dashboards you can filter by product, region and date.",
+    "enabled": true,
     "technology": ""
   },
   {
     "title": "Machine Learning",
-    "description": "Build predictive models and test their performance on new data.",
-    "enabled": false,
+    "description": "Estimate costs or group customers by spending patterns. I test the model on held-out data and show where it makes mistakes.",
+    "enabled": true,
     "technology": ""
   },
   {
     "title": "Computer Vision",
-    "description": "Read handwritten notes, recognize banknotes and locate objects in photos.",
+    "description": "Inspect images for parking spaces, read number plates or turn handwritten notes into editable text for review.",
     "enabled": true,
     "technology": ""
   },
   {
     "title": "Generative AI",
-    "description": "Build document search tools and turn product photos into narrated videos.",
+    "description": "Search a document collection with questions in plain English or turn one article into drafts for multiple channels.",
     "enabled": true,
     "technology": ""
   },
@@ -37,14 +37,14 @@
   },
   {
     "title": "Full Stack AI Development",
-    "description": "Connect a web interface to an AI model through a backend API.",
+    "description": "Connect a React or Next.js interface to a Python API so your team can use the model from a browser.",
     "enabled": true,
     "technology": "FastAPI"
   },
   {
     "title": "Deployment and Integration",
-    "description": "Connect model services to hosted web apps.",
+    "description": "Deploy an interactive dashboard or image analysis tool and give your team a link they can open without installing software.",
     "enabled": true,
-    "technology": "Netlify"
+    "technology": "Streamlit"
   }
 ]

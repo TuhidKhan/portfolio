@@ -1,0 +1,8 @@
+Brand assets remain the property of their respective owners.
+Devicon https://github.com/devicons/devicon
+Lobe Icons https://github.com/lobehub/lobe-icons
+XGBoost https://xgboost.ai/images/logo/xgboost-logo-trimmed.png
+Chroma https://github.com/chroma-core/chroma/blob/main/docs/mintlify/images/favicon.svg
+statsmodels https://www.statsmodels.org/
+seaborn https://github.com/mwaskom/seaborn
+YOLO and FFmpeg via https://simpleicons.org/

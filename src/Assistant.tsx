@@ -17,6 +17,7 @@ const questions = [
   "What technologies do you use?",
   "Show me machine learning projects.",
   "What AI agents have you built?",
+  "What is your education and experience?",
   "Tell me about your mentorship.",
   "How can I contact you?",
   "How can I download your CV?",
@@ -32,6 +33,14 @@ function Answer({ q }: { q: string }) {
           <a href={home + "#contact"}>Contact {p.name}</a>
         </>
       )
+    );
+  if (/educat|degree|experience|academ|university|background/.test(s))
+    return (
+      <a href={home + "#background"}>
+        {[...p.history.Education, ...p.history.Experience]
+          .map((item) => item.role + " · " + item.organization)
+          .join(" / ")}
+      </a>
     );
   if (/mentor|journey|devsil/.test(s))
     return (

@@ -2,10 +2,10 @@
   "name": "Tuhid Khan",
   "title": "Full Stack AI Engineer",
   "domain": "https://tuhidkhan.42web.io",
-  "available": false,
+  "available": true,
   "demoMode": false,
-  "intro": "working across data analytics, machine learning, computer vision and generative AI. I build practical applications and automate everyday workflows.",
-  "bio": "I like building software around a specific problem. How can a shop owner turn a single photo into a video? How can someone check the source of an AI answer? At DevSil, I work through questions like these from the first data sample to the interface people use.",
-  "headline": "I turn complex data",
-  "highlight": "useful AI tools."
+  "intro": "I turn sales data into dashboards, build tools that search your documents, and create apps that spot objects in photos.",
+  "bio": "I’m a fifth-semester Computer Science student at Hazara University. At DevSil, I’ve worked on projects that start with everyday questions. Which products are losing money? Is a parking space free? I build the model and the interface so people can inspect the answer for themselves.",
+  "headline": "I build AI tools",
+  "highlight": "for your business."
 }

@@ -110,11 +110,16 @@ write(
       .join("\n"),
 );
 
+for (const filename of fs.readdirSync("src/logos")) {
+  write("assets/logos/" + filename, fs.readFileSync("src/logos/" + filename));
+}
 const logos = {};
 for (const i of Object.values(icons))
   if (i.title) logos[i.title.toLowerCase()] = i.path;
 const names = [
   "github",
+  "kaggle",
+  "yolo",
   "python",
   "opencv",
   "streamlit",

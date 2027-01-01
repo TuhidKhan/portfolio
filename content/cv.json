@@ -1,0 +1,31 @@
+{
+  "site": "https://tuhidkhan.github.io/portfolio/",
+  "summary": "I build web applications that turn business data, documents and images into interactive reports, searchable references and visual checks. My portfolio includes 21 projects across analytics, machine learning, computer vision and generative AI.",
+  "projects": [
+    {
+      "slug": "superstore-sales",
+      "summary": "Built a Streamlit dashboard for 9,994 retail order lines. Regional filters, monthly sales trends and profit comparisons help identify high-revenue categories with weak margins."
+    },
+    {
+      "slug": "healthcare-costs",
+      "summary": "Compared regression models for insurance charges. Reproduced the notebook’s polynomial Lasso test results in a web app and checked the hosted estimate against a local run."
+    },
+    {
+      "slug": "parking_lot-space-detection",
+      "summary": "Used YOLO and OpenCV to locate parking bays and classify them as free, occupied or partially occupied. Added image review, detection thresholds and counts."
+    },
+    {
+      "slug": "pakistan-law-helper",
+      "summary": "Combined BM25 keyword search with vector retrieval in ChromaDB. The interface shows source sections with generated answers and clears stale results when the question changes."
+    },
+    {
+      "slug": "social-media-content-rewriter",
+      "summary": "Developed a Streamlit tool that turns one article into an X thread, a LinkedIn post and an email newsletter. Added draft comparisons, input change warnings and downloads."
+    }
+  ],
+  "skills": {
+    "Data & ML": "Python, pandas, NumPy, scikit-learn, TensorFlow, Plotly",
+    "Vision & language": "PyTorch, OpenCV, YOLO, EasyOCR, LangChain, Gemini, Groq",
+    "Web & deployment": "React, Next.js, FastAPI, Node.js, Streamlit, GitHub Pages"
+  }
+}

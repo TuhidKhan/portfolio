@@ -16,6 +16,12 @@ import {
   Zap,
   Layers,
   Cloud,
+  ScanText,
+  FileSearch,
+  BookOpenCheck,
+  ChartSpline,
+  Layers3,
+  TextSearch,
 } from "lucide-react";
 declare const LOGOS: Record<string, string>;
 
@@ -113,6 +119,45 @@ const contacts = [
   ["Email", p.email ? "mailto:" + p.email : ""],
   ["WhatsApp", p.whatsapp ? "https://wa.me/" + p.whatsapp : ""],
 ].filter((a) => a[1]);
+export const hireLink = p.email
+  ? "mailto:" + p.email + "?subject=" + enc("Project enquiry")
+  : home + "#contact";
+const marks = new Set(
+  "python opencv numpy pandas scikitlearn matplotlib tensorflow keras pytorch nextjs fastapi streamlit nodejs tailwindcss react express github netlify plotly gemini groq huggingface langchain chromadb seaborn statsmodels xgboost".split(
+    " ",
+  ),
+);
+export function TechnologyMark({ name }: { name: string }) {
+  const id = name.toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (marks.has(id))
+    return (
+      <img
+        className={"mark mark-" + id}
+        width="24"
+        height="24"
+        src={"assets/logos/" + id + (id === "xgboost" ? ".png" : ".svg")}
+        alt=""
+      />
+    );
+  if (name === "YOLO" || name === "FFmpeg")
+    return (
+      <span aria-hidden className={"mark mark-" + id}>
+        <Logo name={name} />
+      </span>
+    );
+  const Icon =
+    (
+      {
+        easyocr: ScanText,
+        ocr: FileSearch,
+        rag: BookOpenCheck,
+        bm25: TextSearch,
+        prophet: ChartSpline,
+        resnet50: Layers3,
+      } as Record<string, typeof ScanText>
+    )[id] || Layers;
+  return <Icon aria-hidden className="method-mark" />;
+}
 export function Logo({ name }: { name: string }) {
   const path = LOGOS[name === "Gemini" ? "google gemini" : name.toLowerCase()];
   if (name === "LinkedIn")
@@ -146,7 +191,7 @@ export function Social({ labels = false }) {
           title={n}
         >
           <Logo name={n} />
-          {labels || n === "Kaggle" ? n : ""}
+          {labels ? n : ""}
           {labels && <ArrowUpRight />}
         </a>
       ))}
@@ -154,7 +199,7 @@ export function Social({ labels = false }) {
   );
 }
 export const cv = p.cv && (
-  <a className="btn" download href={p.cv}>
+  <a className="btn" download="Tuhid-Khan-CV.pdf" href={p.cv}>
     <Download />
     Download CV
   </a>
@@ -224,11 +269,7 @@ export function Header() {
           >
             {dark ? <Sun /> : <Moon />}
           </button>
-          <a
-            className="btn hire"
-            href={home + "#contact"}
-            onClick={() => toggle(false)}
-          >
+          <a className="btn hire" href={hireLink} onClick={() => toggle(false)}>
             Hire Me <ArrowUpRight />
           </a>
           <button

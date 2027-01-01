@@ -5,7 +5,8 @@
     "Python",
     "YOLO",
     "FastAPI",
-    "Netlify"
+    "Netlify",
+    "Streamlit"
   ],
   "github": "https://github.com/TuhidKhan/ppe-detection-system",
   "demo": "https://tuhidkhan-safesite.streamlit.app/",
